@@ -1,4 +1,12 @@
 下面是一个 AuthManagerInterface 的简单实现
+
+在 config/beans/base 中的 添加如下代码进行替换
+```php
+  \Swoft\Auth\Constants\ServiceConstants::AUTH_MANAGER=>[
+        'class'=>{NAMESPACE}\AuthManagerService::class
+    ],
+```
+
 ```php
 /**
  * Class AuthManagerService
