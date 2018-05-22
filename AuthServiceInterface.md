@@ -1,4 +1,5 @@
-```
+下面是 的 AuthServiceInterface 简单实现,auth可以接收到 AclMiddleware 控制的controller 信息
+```php
 /**
  * Class AuthUserService
  * @package Swoft\Auth
