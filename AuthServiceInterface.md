@@ -1,4 +1,12 @@
 下面是 的 AuthServiceInterface 简单实现,auth可以接收到 AclMiddleware 控制的controller 信息
+
+在 config/beans/base 中的 添加如下代码进行替换
+```php
+ \Swoft\Auth\Constants\ServiceConstants::AUTH_USERS_SERVICE=>[
+        'class'=>{NAMESPACE}\AuthService::class
+    ]
+```
+
 ```php
 /**
  * Class AuthUserService
