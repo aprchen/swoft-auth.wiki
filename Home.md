@@ -27,12 +27,12 @@
 
 ```
 
-可以自己继承下面俩个类实现自己的特定逻辑
+可以自己继承下面俩个类实现自己的特定逻辑 可以参考 [AuthManagerInterface](https://github.com/aprchen/swoft-auth/wiki/AuthManagerInterface)
 ```
 \Swoft\Auth\AuthUserService:class;
 \Swoft\Auth\AuthManager:class;
 ```
-也可以用分别实现下面的接口进行替换
+也可以用分别实现下面的接口进行替换 [AuthServiceInterface](https://github.com/aprchen/swoft-auth/wiki/AuthServiceInterface)
 ```
 \Swoft\Auth\Mapping\AuthManagerInterface;
 \Swoft\Auth\Mapping\AuthServiceInterface;
