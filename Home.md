@@ -17,8 +17,8 @@
 
 ```php
 'auth'=>[
-        'service'=>\Swoft\Auth\AuthUserService:class,
-        'manager'=>\Swoft\Auth\AuthManager:class
+        'service'=>\Swoft\Auth\AuthUserService::class,
+        'manager'=>\Swoft\Auth\AuthManager::class
         'jwt'=>[
             'algorithm'=>'HS256',
             'secret'=>'1231231'
