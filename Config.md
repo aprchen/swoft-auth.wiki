@@ -1,6 +1,8 @@
-#配置文件 
+# 配置文件 
 在../src/config/properties/app中添加
-jwt secret 建议不要使用默认值
+
+- jwt secret 建议不要使用默认值
+
 ```php
 'auth'=>[
         'service'=>\Swoft\Auth\AuthUserService:class,
