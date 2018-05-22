@@ -1,8 +1,6 @@
-配置文件
-可以自己继承\Swoft\Auth\AuthUserService:class和\Swoft\Auth\AuthManager:class俩个类实现自己的特定逻辑,也可以用分别实现
-\Swoft\Auth\Mapping\AuthManagerInterface, \Swoft\Auth\Mapping\AuthServiceInterface进行替换
-
-jwt secret 一定自己替换一下
+#配置文件 
+在../src/config/properties/app中添加
+jwt secret 建议不要使用默认值
 ```php
 'auth'=>[
         'service'=>\Swoft\Auth\AuthUserService:class,
@@ -14,3 +12,15 @@ jwt secret 一定自己替换一下
     ],
 
 ```
+
+可以自己继承下面俩个类实现自己的特定逻辑
+```
+\Swoft\Auth\AuthUserService:class;
+\Swoft\Auth\AuthManager:class;
+```
+也可以用分别实现下面的接口进行替换
+```
+\Swoft\Auth\Mapping\AuthManagerInterface;
+\Swoft\Auth\Mapping\AuthServiceInterface;
+```
+
