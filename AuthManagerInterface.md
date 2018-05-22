@@ -15,12 +15,10 @@
  */
 class AuthManagerService extends AuthManager implements AuthManagerInterface
 {
-    /**
-     * @Inject()
-     * @var Redis
+      /**
+     * @var string
      */
-    protected $cache;
-
+    protected $cacheClass = Redis::class;
     /**
      * @var bool 开启缓存
      */
