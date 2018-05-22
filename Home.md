@@ -10,5 +10,31 @@
     ],
 ```
 
-# 接下来就是简单的配置了
+### 配置文件 
+在../src/config/properties/app中添加
+
+- jwt secret 建议不要使用默认值
+
+```php
+'auth'=>[
+        'service'=>\Swoft\Auth\AuthUserService:class,
+        'manager'=>\Swoft\Auth\AuthManager:class
+        'jwt'=>[
+            'algorithm'=>'HS256',
+            'secret'=>'1231231'
+        ]
+    ],
+
+```
+
+可以自己继承下面俩个类实现自己的特定逻辑
+```
+\Swoft\Auth\AuthUserService:class;
+\Swoft\Auth\AuthManager:class;
+```
+也可以用分别实现下面的接口进行替换
+```
+\Swoft\Auth\Mapping\AuthManagerInterface;
+\Swoft\Auth\Mapping\AuthServiceInterface;
+```
 
