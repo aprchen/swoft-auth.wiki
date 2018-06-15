@@ -2,7 +2,7 @@
 
 在 config/beans/base 中的 添加如下代码进行替换
 ```php
-  \Swoft\Auth\Constants\ServiceConstants::AUTH_MANAGER=>[
+ \Swoft\Auth\Mapping\AuthManagerInterface::class=>[
         'class'=>{NAMESPACE}\AuthManagerService::class
     ],
 ```
@@ -64,8 +64,8 @@ class AdminNormalAccount implements AccountTypeInterface
      */
     public function login(array $data):AuthResult
     {
-        $username = $data[self::LOGIN_DATA_USERNAME];
-        $password = $data[self::LOGIN_DATA_PASSWORD];
+        $username = $data[self::LOGIN_IDENTITY];
+        $password = $data[self::LOGIN_CREDENTIAL];
         $user = $this->dao::findOneByUsername($username);
         $res = new AuthResult();
         if($user instanceof AdminUserBean && $user->verify($password)){
